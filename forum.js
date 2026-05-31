@@ -120,7 +120,7 @@ form.addEventListener("submit", (event) => {
 
     title: document.getElementById("title").value,
 
-    body: document.getElementById("body").value,
+    body: document.getElementById("content").value,
 
     date: formattedDate,
   };
